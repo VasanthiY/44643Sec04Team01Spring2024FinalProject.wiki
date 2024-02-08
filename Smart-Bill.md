@@ -1,30 +1,23 @@
 **App Description:**<br>
-Our “Spend Tracker” application for tracking expenses has been carefully designed to give customers deep financial information. Our program, which offers users convenience in monitoring and comprehending their spending, is a trustworthy advisor for both individuals and groups. 
-Key Features: Expense Tracking, Monthly Expense Comparison, Category-wise Expense Comparison, Secure Data Handling, Budget Management.
+Our "Smart Bill" is a bill generator application intends to provide convenience to users by detecting the items a user wants to purchase and generate an order Receipt. We are planning to use Machine Learning algorithms to train the model for detecting the items scanned.
+Key Features: Item recognition, Receipt Storage, Product Beautification, Authentication, Interactive UI.
 <br>
 <br>
 **Target Audience:**
-Our app serves individuals or groups looking for an advanced, user-friendly solution for monitoring and evaluating their spending. Our program is designed to accommodate users with a variety of demands, regardless of whether they are managing group expenses or their own finances.
+Our app serves individuals or groups looking for an advanced, user-friendly solution for bill generation. It mainly serves large retail marts and people for self-checkouts. It can be used as a replacement for QR scanner.
 <br><br>
 **Key Features:**
-1. **Expense Tracking:**
-    * Users can effortlessly input and track their expenses regularly.
-    * Expenses will be categorized into predefined groups, such as groceries, insurance, and miscellaneous items.
-2. **Monthly Expense Comparison:**
-    * A feature will be provided to compare total monthly expenses over different periods.
-    * Users will be able to visualize trends and changes in their spending habits on a month-to-month basis.
-3. **Category-wise Expense Comparison:**
-    * The app will include functionality to compare expenses for each predefined category across various months.
-    * This feature will help users identify areas of potential overspending and opportunities to cut costs.
-4. **User-Friendly Interface:**
-    * We plan to design an intuitive and user-friendly interface to enhance the ease of navigation and data input.
-    * Visual representations like charts and graphs will be incorporated for a quick overview of spending patterns.
-5. **Secure Data Handling:**
-    * Security will be a top priority, especially when dealing with sensitive information.
-    * Stringent measures will be implemented to ensure the confidentiality and protection of user data.
-6. **Budget Management:**
-    * Users will be able to set monthly budgets for different expense categories.
-    * Notifications or alerts will be provided when users are approaching or exceeding their budget limits.
+1. **Item recognition:**
+    * Items purchased by the user would be recognized by the object detection system that would be trained using ML algorithms.
+2. **Receipt Storage:**
+    * Once a bill is generated the receipt would be stored in the database for future references.
+3. **Product Beautification:**
+    * Mart owner should only need to upload the image of product. Its aesthetics would be improved by generating a nice background and adding a user- 
+      friendly description with the help of ML.
+4. **Authentication:**
+    * A secured authorization mechanism would be implemented to make sure that no product price would be tampered.
+5. **Interactive UI:**
+    * A user-friendly UI/UX would be designed for all the views and controls of the app.
 
 **Roles and Responsibilities:**
 <br>
@@ -32,10 +25,9 @@ Our app serves individuals or groups looking for an advanced, user-friendly solu
 *Kalpana Kanakamalla- Frontend (UI design and Integration)*<br>
 
 Design and development of the front-end application, implementing smooth navigation between screens, security measures, integration with backend application. Also, designing app in a user-friendly manner.<br>
-***Features:*** Expense Tracking, User-Friendly Interface, Displaying comparison data in charts/graphs etc., Individual Screens for each functionality/feature.<br><br>
+
 *Jameer Babu Pinjari - Backend (DB/ API Integration)*<br>
 *Sai Ramya Gajula - Backend (DB/ API Integration)*<br>
 
-Design and development of backend systems including database configurations, building API’s, implementing security layer and exposing them to front end.<br>
-***Features:*** Secure Data Handling, Budget Management, Category-wise and Monthly Expense Comparison business logic will be taken care.
+Design and development of backend systems including database configurations, implementing security layer, machine learning algorithms for training model and exposing them to front end.<br>
 
