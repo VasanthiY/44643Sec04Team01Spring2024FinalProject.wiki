@@ -1,3 +1,6 @@
+[Smart Bill Prototype](https://github.com/VasanthiY/44643Sec04Team01Spring2024FinalProject/blob/main/44643Sec04Team01_Prototype.docx) ||
+[Smart Bill Sprint Reports](https://github.com/VasanthiY/44643Sec04Team01Spring2024FinalProject/blob/main/README.md#sprint-reports)
+
 **App Description:**<br>
 Our "Smart Bill" is a bill generator application intends to provide convenience to users by detecting the items a user wants to purchase and generate an order Receipt. We are planning to use Machine Learning algorithms to train the model for detecting the items scanned.
 Key Features: Item recognition, Receipt Storage, Product Beautification, Authentication, Interactive UI.
@@ -30,5 +33,3 @@ Design and development of the front-end application, implementing smooth navigat
 *Sai Ramya Gajula - Backend (DB/ API Integration)*<br>
 
 Design and development of backend systems including database configurations, implementing security layer, machine learning algorithms for training model and exposing them to front end.<br>
-
-[Smart Bill Prototype](https://github.com/VasanthiY/44643Sec04Team01Spring2024FinalProject/blob/main/44643Sec04Team01_Prototype.docx)
